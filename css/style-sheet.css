@@ -1,0 +1,43 @@
+.top-card {
+  background-color: rgb(170, 200, 210);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  margin: 40px auto;
+  border: 1px solid rgb(0, 0, 0);
+  padding-top: 20px;
+}
+body {
+  background-color: rgb(200, 200, 200);
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+  list-style-position: inside;
+}
+.contents-list li,
+h4 {
+  padding-bottom: 20px;
+}
+a {
+  text-decoration: none;
+  color: rgb(85, 139, 193);
+}
+a:hover {
+  color: rgb(0, 94, 255);
+}
+code {
+  background-color: rgb(255, 255, 255);
+  padding: 5px;
+  border: solid 1px rgb(0, 0, 0);
+}
+.requirementsTogether li,
+p,
+h3 {
+  padding-bottom: 30px;
+}
+dt {
+  font-weight: bold;
+  padding: 20px;
+}
+dd {
+  padding: 10px;
+}
